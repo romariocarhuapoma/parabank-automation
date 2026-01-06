@@ -76,7 +76,7 @@ Si usas otras credenciales, actualiza los archivos `.feature` en la sección `Ba
 ### Pruebas de API
 
 ```bash
-mvn clean test -Dtest=KarateRunner
+mvn test -Dtest=KarateRunner
 ```
 
 ### Pruebas de UI
